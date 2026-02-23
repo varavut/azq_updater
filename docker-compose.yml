@@ -1,0 +1,9 @@
+services:
+  azq_updater:
+    build: .
+    network_mode: host          # shares host network — no port mapping needed
+    volumes:
+      - ./config.json:/config.json:ro          # your config file
+      - /path/to/apk/directory:/apks:ro        # local APK directory (read-only)
+    command: ["/azq_updater", "/config.json"]
+    restart: unless-stopped

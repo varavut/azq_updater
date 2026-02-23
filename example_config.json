@@ -1,0 +1,33 @@
+{
+  "apkDir": "/azq",
+  "servers": [
+    "test0.azenqos.com",
+    "gnu0.azenqos.com",
+    "nqmazqmb.ais.th",
+    "aistrial.azenqos.com"
+  ],
+  "groups": [
+    {
+      "name": "Customer A - Pilot",
+      "apkFile": "azq_5g_2558.apk",
+      "targetDate": "2026-02-23T16:35:00",
+      "intervalMinutes": 15,
+      "imeis": ["353437170865668"]
+    },
+    {
+      "name": "Customer B - Full rollout",
+      "apkFile": "azq_5g_2845.apk",
+      "port": 32845,
+      "targetDate": "2026-02-23T16:40:00",
+      "intervalMinutes": 15,
+      "imeis": ["862779070743550"]
+    },
+    {
+      "name": "Customer B - Full rollout",
+      "apkFile": "azq_5g_2848.apk",
+      "targetDate": "2026-02-23T16:45:00",
+      "intervalMinutes": 15,
+      "imeis": ["352496803084122"]
+    }
+  ]
+}
